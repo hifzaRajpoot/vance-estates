@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "eleanor-vance",
+    "name": "Eleanor Vance",
+    "title": "Founder & Managing Partner",
+    "office": "New York",
+    "region": "US",
+    "languages": ["English", "French"],
+    "specialties": ["Ultra-Prime Penthouses", "Architectural Estates", "Family Office Advisory"],
+    "bio": "With two decades advising sovereign families, founders, and collectors across Manhattan, Beverly Hills, and London, Eleanor founded Vance Estates to bring institutional discretion and architectural connoisseurship to private real estate.",
+    "email": "eleanor.vance@vance-estates.com",
+    "phone": "+1 (212) 555-0194",
+    "salesVolumeUsd": 2100000000,
+    "avatarInitials": "EV",
+    "avatarImage": "/images/advisor-eleanor.jpg"
+  },
+  {
+    "slug": "alastair-sterling",
+    "name": "Alastair Sterling",
+    "title": "Senior Partner, United Kingdom",
+    "office": "London",
+    "region": "UK",
+    "languages": ["English", "Italian"],
+    "specialties": ["Prime Central London", "Grade I & II Listed Homes", "English Country Estates"],
+    "bio": "Formerly head of private treaty acquisitions in Mayfair, Alastair orchestrates discreet off-market mandates across Kensington, Belgravia, and the Cotswolds for transatlantic buyers relocating to the United Kingdom.",
+    "email": "a.sterling@vance-estates.com",
+    "phone": "+44 20 7946 0821",
+    "salesVolumeUsd": 1480000000,
+    "avatarInitials": "AS",
+    "avatarImage": "/images/advisor-alastair.jpg"
+  },
+  {
+    "slug": "camille-laurent",
+    "name": "Camille Laurent",
+    "title": "Senior Partner, Continental Europe",
+    "office": "Geneva",
+    "region": "Europe",
+    "languages": ["French", "English", "Italian", "German"],
+    "specialties": ["Mediterranean Waterfronts", "Alpine Sanctuaries", "Swiss Residency Estates"],
+    "bio": "Based in Rue du Rhône, Camille oversees trophy acquisitions spanning Lake Geneva, Cap-Ferrat, Lake Como, and Mallorca, partnering closely with European tax counsel and heritage restoration architects.",
+    "email": "c.laurent@vance-estates.com",
+    "phone": "+41 22 555 0418",
+    "salesVolumeUsd": 1240000000,
+    "avatarInitials": "CL",
+    "avatarImage": "/images/advisor-camille.jpg"
+  },
+  {
+    "slug": "julian-mercer",
+    "name": "Julian Mercer",
+    "title": "Director, Western US & Alpine",
+    "office": "New York",
+    "region": "US",
+    "languages": ["English", "Spanish"],
+    "specialties": ["Beverly Hills Modernism", "Aspen Legacy Compounds", "New Construction"],
+    "bio": "Specializing in architect-commissioned estates from Trousdale Estates to Red Mountain, Julian guides global buyers through ground-up due diligence, privacy engineering, and off-market land assembly.",
+    "email": "j.mercer@vance-estates.com",
+    "phone": "+1 (310) 555-0142",
+    "salesVolumeUsd": 890000000,
+    "avatarInitials": "JM",
+    "avatarImage": "/images/advisor-julian.jpg"
+  }
+]

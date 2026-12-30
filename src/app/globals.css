@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --vance-bg: #FFFFFF;
+  --vance-mist: #F1F5F9;
+  --vance-ink: #0F172A;
+  --vance-steel: #475569;
+  --vance-sky: #0284C7;
+  --vance-sky-bright: #0EA5E9;
+  --vance-ice: rgba(14, 165, 233, 0.08);
+  --vance-border: rgba(15, 23, 42, 0.08);
+  --background: #FFFFFF;
+  --foreground: #0F172A;
+}
+
+@theme inline {
+  --color-ink: #0F172A;
+  --color-steel: #475569;
+  --color-mist: #F1F5F9;
+  --color-sky-brand: #0284C7;
+  --color-sky-bright: #0EA5E9;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FFFFFF;
+  color: #0F172A;
+  font-family: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.028em;
+}
+
+::selection {
+  background: rgba(14, 165, 233, 0.2);
+  color: #0F172A;
+}
+
+/* Minimal Scandinavian architectural dot/grid textures */
+.arch-grid-subtle {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.032) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.arch-ice-glow {
+  background:
+    radial-gradient(60% 50% at 85% 15%, rgba(14, 165, 233, 0.09) 0%, transparent 70%),
+    radial-gradient(50% 45% at 10% 80%, rgba(2, 132, 199, 0.05) 0%, transparent 65%);
+}
+
+/* Frosted white & ice-blue glassmorphism surfaces */
+.glass-pill {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(226, 232, 240, 0.85);
+}
+
+.glass-surface {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(15, 23, 42, 0.07);
+}
+
+.glass-ice {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(240, 249, 255, 0.82) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(2, 132, 199, 0.16);
+}
+
+.card-lift {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 50px -18px rgba(15, 23, 42, 0.12),
+    0 0 0 1px rgba(2, 132, 199, 0.18);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
